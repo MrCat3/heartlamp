@@ -1,0 +1,107 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>心灯 - 都市灵修深夜陪伴</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 光晕背景 -->
+        <div class="glow-bg" id="glowBg"></div>
+
+        <!-- 灵修短语 -->
+        <div class="mantra" id="mantra"></div>
+
+        <!-- 蜡烛 -->
+        <div class="candle-wrapper page-enter" id="candleWrapper">
+            <div class="flame-container" id="flameContainer">
+                <div class="flame-glow"></div>
+                <div class="flame" id="flame"></div>
+                <div class="smoke" id="smoke"></div>
+            </div>
+            <div class="wick"></div>
+            <div class="candle"></div>
+            <div class="holder"></div>
+            <div class="click-hint" id="clickHint">点击点燃</div>
+        </div>
+
+        <!-- 呼吸引导 -->
+        <div class="breath-guide" id="breathGuide"></div>
+
+        <!-- 工具栏 -->
+        <div class="toolbar" id="toolbar">
+            <button class="tool-btn" id="wishBtn" title="写下心愿">📜</button>
+            <button class="tool-btn" id="cardBtn" title="抽取灵修卡">🎴</button>
+            <button class="tool-btn" id="soundBtn" title="白噪音">🔇</button>
+            <button class="tool-btn" id="breathBtn" title="呼吸引导">🌬️</button>
+            <button class="tool-btn" id="blowBtn" title="吹灭蜡烛">💨</button>
+        </div>
+    </div>
+
+    <button class="contact-fab" id="contactFab" title="联系我">💬</button>
+
+    <div class="volume-popover" id="volumePopover">
+        <div class="volume-row">
+            <div class="volume-label">音量</div>
+            <div class="volume-value" id="volumeValue">70%</div>
+        </div>
+        <input class="volume-range" id="volumeRange" type="range" min="0" max="100" step="1" value="70">
+    </div>
+
+    <!-- 心愿面板 -->
+    <div class="wish-panel" id="wishPanel">
+        <div class="wish-title">写下你想放下的事</div>
+        <div class="wish-paper" id="wishPaper">
+            <textarea class="wish-textarea" id="wishText" placeholder="把心事写在这里...&#10;&#10;写完后，让它随火焰化为灰烬"></textarea>
+        </div>
+        <div class="burn-complete" id="burnComplete">
+            <div class="burn-complete-main" id="burnCompleteMain">已交付宇宙 ✨</div>
+            <div class="burn-complete-reply" id="burnCompleteReply"></div>
+            <div class="burn-complete-guide" id="burnCompleteGuide"></div>
+        </div>
+        <div class="wish-actions" id="wishActions">
+            <button class="wish-btn" id="wishCancel">返回</button>
+            <button class="wish-btn burn" id="wishBurn">焚烧释放 🔥</button>
+        </div>
+    </div>
+
+    <!-- 抽卡面板 -->
+    <div class="card-panel" id="cardPanel">
+        <div class="card" id="card">
+            <div class="card-symbol" id="cardSymbol">🌙</div>
+            <div class="card-text" id="cardText">点击抽取今日灵修卡</div>
+            <div class="card-hint">轻触卡片</div>
+        </div>
+        <button class="card-close" id="cardClose">收下这份启示</button>
+    </div>
+
+    <div class="contact-panel" id="contactPanel">
+        <div class="contact-box">
+            <div class="contact-line static" id="contactLineIdea">如果你有更多产品的想法</div>
+            <button class="contact-line" id="contactLineWechat"></button>
+        </div>
+    </div>
+
+    <!-- 晚安提示 -->
+    <div class="goodnight" id="goodnight">晚安，明天见 🌙</div>
+
+    <!-- 焚烧光晕 -->
+    <div class="burn-glow" id="burnGlow"></div>
+
+    <!-- 粒子层（统一承载火星/灰烬/余烬，减少DOM抖动） -->
+    <div class="particle-layer" id="particleLayer"></div>
+
+    <!-- 统计 -->
+    <div class="stats" id="stats"></div>
+
+    <!-- 音效提示 -->
+    <div class="sound-hint" id="soundHint"></div>
+
+    <script src="js/universe.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
+
+
