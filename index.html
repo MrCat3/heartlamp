@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="color-scheme" content="dark">
     <title>心灯 - 都市灵修深夜陪伴</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -35,7 +36,7 @@
             <button class="tool-btn" id="wishBtn" title="写下心愿">📜</button>
             <button class="tool-btn" id="cardBtn" title="抽取灵修卡">🎴</button>
             <button class="tool-btn" id="soundBtn" title="白噪音">🔇</button>
-            <button class="tool-btn" id="breathBtn" title="呼吸引导">🌬️</button>
+            <button class="tool-btn" id="breathBtn" title="进入冥想">🌬️</button>
             <button class="tool-btn" id="blowBtn" title="吹灭蜡烛">💨</button>
         </div>
     </div>
@@ -77,6 +78,18 @@
         <button class="card-close" id="cardClose">收下这份启示</button>
     </div>
 
+    <div class="card-gallery" id="cardGallery">
+        <div class="card-gallery-sheet">
+            <div class="card-gallery-title">启示卡册</div>
+            <div class="card-gallery-grid" id="cardGalleryGrid"></div>
+            <div class="card-gallery-pager">
+                <button class="card-gallery-nav" id="cardGalleryPrev">‹</button>
+                <div class="card-gallery-page" id="cardGalleryPage"></div>
+                <button class="card-gallery-nav" id="cardGalleryNext">›</button>
+            </div>
+        </div>
+    </div>
+
     <div class="contact-panel" id="contactPanel">
         <div class="contact-box">
             <div class="contact-line static" id="contactLineIdea">如果你有更多产品的想法</div>
@@ -100,6 +113,14 @@
     <div class="sound-hint" id="soundHint"></div>
 
     <script src="js/universe.js"></script>
+    <script src="js/data.mantras.js"></script>
+    <script src="js/data.cards.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/card.js"></script>
+    <script src="js/wish.js"></script>
+    <script src="js/fireGaze.js"></script>
+    <script src="js/candle.js"></script>
     <script src="js/app.js"></script>
 </body>
 </html>
